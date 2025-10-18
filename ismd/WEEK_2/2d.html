@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Frames Demo</title>
+<style>
+  body { font-family: Arial, sans-serif; margin:0; padding:0; }
+  .frames { display: flex; height: 300px; }
+  .frame { flex:1; border:1px solid black; margin:2px; padding:10px; overflow:auto; }
+</style>
+</head>
+<body>
+<h2 style="text-align:center;">Vertical Frames Demo</h2>
+<div class="frames">
+  <div class="frame">
+    <h4>Image</h4>
+    <img src="123.png" alt="JS Logo" width="70%" height="170">
+  </div>
+  <div class="frame">
+    <h4>Paragraph</h4>
+    <p>Frames divide content into sections. This shows an image, text, and links side by side.</p>
+  </div>
+  <div class="frame">
+    <h4>Links</h4>
+    <ul>
+      <li><a href="https://www.wikipedia.org" target="_blank">Wikipedia</a></li>
+      <li><a href="https://www.w3schools.com" target="_blank">W3Schools</a></li>
+      <li><a href="https://openai.com" target="_blank">OpenAI</a></li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>

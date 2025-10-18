@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Class Timetable — Table Attributes Demo</title>
+</head>
+<body>
+  <h2>Weekly Class Timetable</h2>
+  <!-- Using border, cellspacing, cellpadding, caption, rowspan and colspan -->
+  <table border="1" cellspacing="4" cellpadding="8">
+    <caption><strong>Semester 1 — Time Table</strong></caption>
+    <tr>
+      <th>Time</th>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+      <th>Friday</th>
+    </tr>
+
+    <tr>
+      <td>09:00 - 10:00</td>
+      <td>Mathematics</td>
+      <td>Physics</td>
+      <td rowspan="2">Computer Lab<br><small>(09:00 - 11:00)</small></td>
+      <td>Chemistry</td>
+      <td>English</td>
+    </tr>
+
+    <tr>
+      <td>10:00 - 11:00</td>
+      <td>Mathematics</td>
+      <td>Physics</td>
+      <!-- Wednesday continues from previous row due to rowspan="2" -->
+      <td>Chemistry</td>
+      <td>English</td>
+    </tr>
+
+    <tr>
+      <td>11:00 - 12:00</td>
+      <td>Break</td>
+      <td>Break</td>
+      <td>Break</td>
+      <td>Break</td>
+      <td>Break</td>
+    </tr>
+
+    <tr>
+      <td>12:00 - 13:00</td>
+      <td colspan="2">Group Activity (All Sections)</td>
+      <td>Electives</td>
+      <td>Workshop</td>
+      <td>Project</td>
+    </tr>
+
+    <tr>
+      <td>13:00 - 14:00</td>
+      <td>Lunch</td>
+      <td>Lunch</td>
+      <td>Lunch</td>
+      <td>Lunch</td>
+      <td>Lunch</td>
+    </tr>
+
+    <tr>
+      <td>14:00 - 15:00</td>
+      <td>Biology</td>
+      <td>Mathematics</td>
+      <td>Physics</td>
+      <td colspan="2">Guest Lecture (14:00 - 16:00)</td>
+    </tr>
+
+  </table>
+
+</body>
+</html>

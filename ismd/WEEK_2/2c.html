@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+</head>
+<body>
+  <h2>Student Registration Form</h2>
+
+  <form>
+    <table border="1" cellpadding="8" cellspacing="0">
+      <tr>
+        <td>Full Name:</td>
+        <td><input type="text" name="fullname" required></td>
+      </tr>
+      <tr>
+        <td>Email:</td>
+        <td><input type="email" name="email" required></td>
+      </tr>
+      <tr>
+        <td>Password:</td>
+        <td><input type="password" name="password" required></td>
+      </tr>
+      <tr>
+        <td>Confirm Password:</td>
+        <td><input type="password" name="confirmpassword" required></td>
+      </tr>
+      <tr>
+        <td>Phone Number:</td>
+        <td><input type="tel" name="phone" pattern="[0-9]{10}" placeholder="10-digit number"></td>
+      </tr>
+      <tr>
+        <td>Age:</td>
+        <td><input type="number" name="age" min="1" max="100"></td>
+      </tr>
+      <tr>
+        <td>Date of Birth:</td>
+        <td><input type="date" name="dob"></td>
+      </tr>
+      <tr>
+        <td>Gender:</td>
+        <td>
+          <input type="radio" name="gender" value="male"> Male
+          <input type="radio" name="gender" value="female"> Female
+          <input type="radio" name="gender" value="other"> Other
+        </td>
+      </tr>
+      <tr>
+        <td>Hobbies:</td>
+        <td>
+          <input type="checkbox" name="hobby" value="reading"> Reading
+          <input type="checkbox" name="hobby" value="sports"> Sports
+          <input type="checkbox" name="hobby" value="music"> Music
+          <input type="checkbox" name="hobby" value="travel"> Travel
+          <input type="checkbox" name="hobby" value="gaming"> Gaming
+        </td>
+      </tr>
+      <tr>
+        <td>Course:</td>
+        <td>
+          <select name="course">
+            <option value="">--Select--</option>
+            <option value="cse">Computer Science</option>
+            <option value="ece">Electronics</option>
+            <option value="mech">Mechanical</option>
+            <option value="civil">Civil</option>
+            <option value="bio">Biotechnology</option>
+            <option value="it">Information Technology</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Address:</td>
+        <td>
+          <textarea name="address" rows="3" cols="25"></textarea>
+        </td>
+      </tr>
+      <tr>
+        <td>City:</td>
+        <td><input type="text" name="city"></td>
+      </tr>
+      <tr>
+        <td>State:</td>
+        <td><input type="text" name="state"></td>
+      </tr>
+      <tr>
+        <td>Country:</td>
+        <td>
+          <select name="country">
+            <option value="">--Select--</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+            <option value="canada">Canada</option>
+            <option value="australia">Australia</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Upload Photo:</td>
+        <td><input type="file" name="photo"></td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+</body>
+</html>
